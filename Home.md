@@ -20,7 +20,7 @@ It includes social media and other platform integrations allowing you to work se
 - **Authentication:** SupaBase Auth (email - password, magic link, and otp)
 - **Server-side Caching:** Redis
 - **Monitoring:** Prometheus, Grafana, Sentry, Actuator
-- **Development Tools**: Intellij Idea, WebStorm, Sonarlint, git, github
+- **Development Tools**: Intellij Idea, WebStorm, Sonarlint, git, github, swagger, sentry, docker, github actions
 - **Testing:**
 	- **Unit Testing:** TestNG
 	- **Integration Testing:** JMeter
